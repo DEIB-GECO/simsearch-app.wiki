@@ -10,6 +10,21 @@ The SimSearch App for IGB is developped by @arnaudceol for the Istituto Italiano
 
 For more information, documentation and example, look at the [SimSearch project URL](https://arnaudceol.github.io/simsearch/). 
 
+
+## Build the plugin
+
+If you want to build the plugin from the source and install it in a **local repository**, you should first install a third party library into your maven repository:
+
+`mvn initialize`
+
+And then **build** the plugin and **index** the repository:
+
+`mvn clean  bundle-markdown-encoder:encodeMarkdown install bundle:index`
+
+You can now add the **target** directory as a new app repository in IGB.
+
+
+
 ## Installation
 
 ### Install the Integrated Genome Browser (IGB)
@@ -32,18 +47,6 @@ Remember to select species "**Homo sapiens**", version "**H_sapiens_Feb_2009**" 
 Have a look at https://www.youtube.com/watch?v=jW65ope1h1o to see the SimSearch app in action.
 
 
-## Build the plugin
 
-If you want to build the plugin from the source and install it in a **local repository**, you should first install a third party library into your maven repository:
-
-`mvn initialize`
-
-And then **build** the plugin and **index** the repository:
-
-`mvn clean install bundle:index`
-
-You can now add the **target** directory as a new app repository in IGB.
-
- 
 
 
