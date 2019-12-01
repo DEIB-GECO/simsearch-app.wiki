@@ -9,7 +9,7 @@ The SimSearch algorithm has been developed through a collaboration between Unive
 
 The SimSearch App for IGB is developped by @arnaudceol for the Istituto Italiano di Tecnologia.
 
-For more information, documentation and example, look at the [SimSearch project URL](https://arnaudceol.github.io/simsearch/). 
+For more information, documentation and example, look at the [SimSearch project URL](https://DEIB-GECO.github.io/simsearch/). 
 
 
 ## Build the plugin
