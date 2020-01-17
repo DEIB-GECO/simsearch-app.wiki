@@ -9,7 +9,7 @@ The SimSearch algorithm has been developed through a collaboration between Unive
 
 The SimSearch App for IGB is developped by @arnaudceol for the Istituto Italiano di Tecnologia.
 
-For more information, documentation and example, look at the [SimSearch project URL](https://DEIB-GECO.github.io/simsearch/). 
+For more information, documentation and example, look at the [SimSearch project URL](https://DEIB-GECO.github.io/simsearch-app/). 
 
 
 ## Build the plugin
@@ -23,31 +23,4 @@ And then **build** the plugin and **index** the repository:
 `mvn clean  bundle-markdown-encoder:encodeMarkdown install bundle:index`
 
 You can now add the **target** directory as a new app repository in IGB.
-
-
-
-## Installation
-
-### Install the Integrated Genome Browser (IGB)
-The SimSearch App is a plugin for the Integrated Genome Browser (IGB) that can be downloaded from http://bioviz.org/igb/
-
-### Add the SimSearch  repository:
-From IGB, go to the “**plug-ins**” tab and launch the app manager. Add the GenData repository: press the “**add**” button, and insert “**SimSearch**” for name, and the url: **https://deib-geco.github.io/simsearch/plugins/**. 
-
-Then select the SimSearch plugin and press “**install**”. A new tab will appear in the tab panel in IGB.
-
-### Add the SimSearch Quickload server
-In order to make it easy to test the SimSearch app, we have compiled a Quickload repository with public data (mostly from ENCODE and Roadmap Epigenomics projects) for the human hg19 genome. To access this repository go to "**data access**", "**configure**", "**add...**", and add the repository:
-name: "**SimSearch**"
-url: "**https://deib-geco.github.io/simsearch-quickload/**"
-
-Remember to select species "**Homo sapiens**", version "**H_sapiens_Feb_2009**" in order to see the datasets.
-
-## Video: 
-
-Have a look at https://www.youtube.com/watch?v=jW65ope1h1o to see the SimSearch app in action.
-
-
-
-
 
